@@ -1,0 +1,22 @@
+{
+  "refine_models": [
+    {
+      "value": "your-vision-model-id",
+      "label": "示例：网关上的视觉模型",
+      "description": "复制本文件为 model_presets.json 后按需修改；会与内置列表合并"
+    }
+  ],
+  "image_models": [
+    {
+      "value": "your-image-edit-model-id",
+      "label": "示例：图像编辑模型",
+      "description": "相同 value 只保留先出现的条目（内置优先）"
+    }
+  ],
+  "output_sizes": [
+    {
+      "value": "3072x3072",
+      "label": "示例：自定义更大尺寸（需网关支持）"
+    }
+  ]
+}

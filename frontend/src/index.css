@@ -1,0 +1,84 @@
+:root {
+  --text: #5c5668;
+  --text-h: #0c0a12;
+  --bg: #faf9fc;
+  --panel: #ffffff;
+  --border: #e8e6ee;
+  --code-bg: #f0eef5;
+  --accent: #6d28d9;
+  --accent-hover: #5b21b6;
+  --accent-muted: rgba(109, 40, 217, 0.12);
+  --accent-border: rgba(109, 40, 217, 0.4);
+  --danger: #b91c1c;
+  --ok: #047857;
+  --radius: 10px;
+  --sans: system-ui, 'Segoe UI', Roboto, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  --mono: ui-monospace, Consolas, monospace;
+
+  font: 16px/150% var(--sans);
+  color: var(--text);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --text: #a8a3b3;
+    --text-h: #f4f3f8;
+    --bg: #0f1014;
+    --panel: #18191f;
+    --border: #2a2c35;
+    --code-bg: #22232c;
+    --accent: #a78bfa;
+    --accent-hover: #c4b5fd;
+    --accent-muted: rgba(167, 139, 250, 0.15);
+    --accent-border: rgba(167, 139, 250, 0.45);
+    --danger: #f87171;
+    --ok: #34d399;
+    color-scheme: dark;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+#root {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 28px clamp(16px, 4vw, 64px) 64px;
+  min-height: 100svh;
+}
+
+h1 {
+  font-size: 1.65rem;
+  font-weight: 600;
+  color: var(--text-h);
+  margin: 0 0 8px;
+  letter-spacing: -0.02em;
+}
+
+h2 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text-h);
+  margin: 0 0 10px;
+}
+
+p.lead {
+  margin: 0 0 24px;
+  font-size: 0.95rem;
+  max-width: 72ch;
+}
+
+.app-header {
+  margin-bottom: clamp(20px, 3vw, 36px);
+}
